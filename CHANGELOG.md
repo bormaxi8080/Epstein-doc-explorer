@@ -4,7 +4,16 @@ Changes to this fork are recorded here; upstream history remains in Git.
 
 ## Unreleased
 
+### Fixed
+
+- Update local data paths to the operator-confirmed
+  `/Volumes/Transcend/workspace/data/` after the external directory move.
+- Correct the Codebase MCP registration example to the current checkout path.
+
 ### Added
+
+- Add tracked Paperclip maintainer instructions, a private project-scoped MCP
+  launcher and local integration documentation for the dedicated agent.
 
 - Register the operator-supplied public Google Drive folder, verify its manifest
   against the publisher pin, and map all 33 listed payloads to Drive file IDs.

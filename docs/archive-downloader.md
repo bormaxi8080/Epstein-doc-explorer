@@ -329,8 +329,8 @@ in [PRAGMA integrity_check](https://www.sqlite.org/pragma.html#pragma_integrity_
 ## Authorized live pilot (2026-11-11)
 
 The operator authorized the first 250 files from the complete PW-010 1.0.42
-inventory at `/Volumes/Transcend/data/EA/doj_disclosures.json`. The independent
-output root is `/Volumes/Transcend/data/EA-download`. All copied inputs, SQLite,
+inventory at `/Volumes/Transcend/workspace/data/EA/doj_disclosures.json`. The independent
+output root is `/Volumes/Transcend/workspace/data/EA-download`. All copied inputs, SQLite,
 originals, partials, receipts, event logs and scratch reside on that external disk.
 
 - Source snapshot: `292e4f9c7dfd447097cf8522e405dae8`.
@@ -380,9 +380,9 @@ creates a new immutable directory beside it, and never starts acquisition:
 
 ```bash
 .venv/bin/python scripts/download_archive.py \
-  --destination /Volumes/Transcend/data/EA-download \
-  split --dump /Volumes/Transcend/data/EA/doj_disclosures.json \
-  --output /Volumes/Transcend/data/EA/inventory-parts/292e4f9c7dfd447097cf8522e405dae8 \
+  --destination /Volumes/Transcend/workspace/data/EA-download \
+  split --dump /Volumes/Transcend/workspace/data/EA/doj_disclosures.json \
+  --output /Volumes/Transcend/workspace/data/EA/inventory-parts/292e4f9c7dfd447097cf8522e405dae8 \
   --target-mb 75
 ```
 
@@ -428,8 +428,8 @@ Connect the complete set using the same existing download destination:
 
 ```bash
 .venv/bin/python scripts/download_archive.py \
-  --destination /Volumes/Transcend/data/EA-download \
-  plan --manifest /Volumes/Transcend/data/EA/inventory-parts/292e4f9c7dfd447097cf8522e405dae8/manifest.json
+  --destination /Volumes/Transcend/workspace/data/EA-download \
+  plan --manifest /Volumes/Transcend/workspace/data/EA/inventory-parts/292e4f9c7dfd447097cf8522e405dae8/manifest.json
 ```
 
 A new destination validates/pins all parts and runs the same schema, hierarchy,
@@ -466,19 +466,19 @@ Reserve checks protect free space but are not a filesystem quota.
 ### Verified local conversion, 2026-11-16
 
 The completed snapshot `292e4f9c7dfd447097cf8522e405dae8` was converted without
-modifying or moving `/Volumes/Transcend/data/EA/doj_disclosures.json` or its pinned
+modifying or moving `/Volumes/Transcend/workspace/data/EA/doj_disclosures.json` or its pinned
 copy. Original SHA-256 remains
 `7e4791264d49dd256c1eaaf381e5da0764d2bc4d39f7fea56614abce740a47b8`.
 
 - Exported manifest:
-  `/Volumes/Transcend/data/EA/inventory-parts/292e4f9c7dfd447097cf8522e405dae8/manifest.json`.
+  `/Volumes/Transcend/workspace/data/EA/inventory-parts/292e4f9c7dfd447097cf8522e405dae8/manifest.json`.
 - Manifest SHA-256:
   `17b3ccb36f18387675556374201165ed9c70deec1515ecc9ca930ce5316ebfef`.
 - 24 parts total 1,769,830,164 bytes. The first 23 are approximately 75 MB each;
   the final part is 44,838,516 bytes. The largest is 74,999,990 bytes.
 - Records: 1,396,813 tree nodes, 1,396,719 unique assets and 27,980 pages.
   All 1,396,720 occurrences and 408,135,188,823 expected payload bytes are retained.
-- The existing `/Volumes/Transcend/data/EA-download` ledger now uses its own
+- The existing `/Volumes/Transcend/workspace/data/EA-download` ledger now uses its own
   byte-identical pinned set at
   `.pw010-download/inputs/bundles/17b3ccb36f18387675556374201165ed9c70deec1515ecc9ca930ce5316ebfef/`.
   Payload and catalog paths, receipt identities, attempts and frozen selection
@@ -487,9 +487,9 @@ copy. Original SHA-256 remains
   PDFs, with zero failures and all content fully checked. It took 125.052 seconds
   and observed 131,088,384 bytes peak child RSS on this Mac. The pilot JSONL hash
   remains `687aeeebbe50700ead14662a2e4cdb7486e535698eb65757e92a822ea0714262`.
-  The current report remains `/Volumes/Transcend/data/EA-download/verify-result.json`.
+  The current report remains `/Volumes/Transcend/workspace/data/EA-download/verify-result.json`.
 - Split/attachment/audit logs and split/audit measurements are under
-  `/Volumes/Transcend/data/EA/inventory-parts/`. No new archive payloads were fetched.
+  `/Volumes/Transcend/workspace/data/EA/inventory-parts/`. No new archive payloads were fetched.
 
 This confirms the input conversion and the existing pilot. The full archive
 payload download is still incomplete; inventory completeness and pilot audit

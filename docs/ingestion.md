@@ -64,7 +64,7 @@ automatically starts analysis. See [offline hardening](development-hardening.md)
 The cloned `data/` corpus is retained unchanged. The current checkout's
 `document_analysis.db` is a 134-byte Git LFS pointer, not the 279,040,000-byte
 SQLite object. The verified object is now available externally at
-`/Volumes/Transcend/data/EA-explorer/baseline/document_analysis.db`; see the corpus
+`/Volumes/Transcend/workspace/data/EA-explorer/baseline/document_analysis.db`; see the corpus
 verification record. Pass that external path as `--base-db`;
 synthetic tests do not establish real-corpus readiness.
 

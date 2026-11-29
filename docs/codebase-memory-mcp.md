@@ -6,7 +6,7 @@ Do not use Oriol's graph as evidence for this checkout.
 Register with the connected MCP tool:
 
 ```json
-{"repo_path":"/Users/imaxi/workspace/projects/Epstein-doc-explorer","name":"Epstein-doc-explorer","mode":"fast","persistence":false}
+{"repo_path":"/Volumes/Transcend/workspace/projects/Epstein-doc-explorer","name":"Epstein-doc-explorer","mode":"fast","persistence":false}
 ```
 
 Or use the installed CLI, from any working directory:

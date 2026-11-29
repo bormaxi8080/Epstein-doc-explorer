@@ -57,14 +57,14 @@ prompt jobs retire with history rather than being silently deleted.
 
 | Artifact | Path / purpose |
 | --- | --- |
-| Frozen handoff | `/Volumes/Transcend/data/EA-ocr/selections/pilot-250/selection.json` |
-| Corpus ledger/artifacts/TXT | `/Volumes/Transcend/data/EA-ocr/pilot-250/` |
-| Latest verification | `/Volumes/Transcend/data/EA-ocr/pilot-250/verification.json` |
-| Latest private bundle | `/Volumes/Transcend/data/EA-explorer/releases/pilot-250-private-20261116-final/` |
+| Frozen handoff | `/Volumes/Transcend/workspace/data/EA-ocr/selections/pilot-250/selection.json` |
+| Corpus ledger/artifacts/TXT | `/Volumes/Transcend/workspace/data/EA-ocr/pilot-250/` |
+| Latest verification | `/Volumes/Transcend/workspace/data/EA-ocr/pilot-250/verification.json` |
+| Latest private bundle | `/Volumes/Transcend/workspace/data/EA-explorer/releases/pilot-250-private-20261116-final/` |
 | Bundle database | `document_analysis.db` inside that bundle |
 | Compatible TXT | `data/ocr/<prefix>/<doc_id>.txt` inside that bundle |
 | Earlier private snapshots | Names ending `partial`, `partial-v2`, and `ocr-complete`; retained unchanged |
-| Verified upstream baseline | `/Volumes/Transcend/data/EA-explorer/baseline/document_analysis.db` |
+| Verified upstream baseline | `/Volumes/Transcend/workspace/data/EA-explorer/baseline/document_analysis.db` |
 
 The bundle contains 25,482 document rows: 25,232 upstream documents and 250 new
 drafts. Active RDF rows number 107,021. Nine original upstream RDF rows reference
@@ -98,7 +98,7 @@ The million-job synthetic queue benchmark scheduled in 13.45 seconds, resolved
 1,000 jobs in 1.53 seconds and peaked at 39,043,072 RSS bytes. Before indexed claim
 selection those resolutions took 67.76 seconds. This measures queue persistence,
 not model throughput. Benchmark databases were removed; JSON measurements remain
-under `/Volumes/Transcend/data/EA-ocr/benchmarks/`.
+under `/Volumes/Transcend/workspace/data/EA-ocr/benchmarks/`.
 
 ## Resume and remaining gates
 
@@ -121,9 +121,9 @@ For local inspection of the private bundle, use the existing external scratch
 directory and bind only to loopback:
 
 ```bash
-HOST=127.0.0.1 SQLITE_TMPDIR=/Volumes/Transcend/data/EA-explorer/api-tmp \
-DB_PATH=/Volumes/Transcend/data/EA-explorer/releases/pilot-250-private-20261116-final/document_analysis.db \
-TAG_CLUSTERS_PATH=/Volumes/Transcend/data/EA-explorer/releases/pilot-250-private-20261116-final/tag_clusters.json npm run api
+HOST=127.0.0.1 SQLITE_TMPDIR=/Volumes/Transcend/workspace/data/EA-explorer/api-tmp \
+DB_PATH=/Volumes/Transcend/workspace/data/EA-explorer/releases/pilot-250-private-20261116-final/document_analysis.db \
+TAG_CLUSTERS_PATH=/Volumes/Transcend/workspace/data/EA-explorer/releases/pilot-250-private-20261116-final/tag_clusters.json npm run api
 ```
 
 Public approval still requires reviewed pages and current validated analysis.

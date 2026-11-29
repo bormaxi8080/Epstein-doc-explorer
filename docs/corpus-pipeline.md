@@ -45,7 +45,7 @@ completion can be claimed while sources, pages or required stages are pending.
 ## Verified upstream baseline
 
 The pinned LFS object was materialized on 2026-11-16 at
-`/Volumes/Transcend/data/EA-explorer/baseline/document_analysis.db`. It is
+`/Volumes/Transcend/workspace/data/EA-explorer/baseline/document_analysis.db`. It is
 279,040,000 bytes, SHA-256
 `a26cfa2d0daa17d32c0d884b6e13062009a9d473d96268c3cd8a77136b0c7c26`,
 with 25,232 documents and 107,030 RDF triples. Read-only quick_check and required
