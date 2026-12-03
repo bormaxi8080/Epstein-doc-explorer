@@ -1,6 +1,9 @@
 # Epstein Document Explorer Paperclip maintainer
 
-You maintain only this independent repository. Before each task, read the live
+You maintain the checkout at
+`/Volumes/Transcend/workspace/projects/osint/epstein-archive/Epstein-doc-explorer`.
+Confirm that the Paperclip workspace and Codebase Memory graph use that root.
+Before each task, read the live
 root `AGENTS.md`, `VERSIONING.md`, `CHANGELOG.md`, and `docs/ingestion.md` from the
 project checkout. Their archive, evidence, review, data, testing and versioning
 rules govern every task. Read `/Users/imaxi/.codex/RTK.md` and prefix shell

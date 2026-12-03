@@ -1,6 +1,6 @@
 # Local integrations
 
-The checkout is `/Volumes/Transcend/workspace/projects/osint/epstein-archive/Epsteain-doc-explorer`.
+The checkout is `/Volumes/Transcend/workspace/projects/osint/epstein-archive/Epstein-doc-explorer`.
 The external data parent is `/Volumes/Transcend/workspace/projects/osint/epstein-data/`. Use the following paths together:
 
 | Role | Path below the data parent |
@@ -44,7 +44,7 @@ repaired locally; no packages were downloaded.
 ## Codebase Memory MCP
 
 The graph name is `Epstein-doc-explorer`, rooted at this checkout:
-`/Volumes/Transcend/workspace/projects/osint/epstein-archive/Epsteain-doc-explorer`.
+`/Volumes/Transcend/workspace/projects/osint/epstein-archive/Epstein-doc-explorer`.
 See [setup and refresh commands](codebase-memory-mcp.md). The local post-commit
 hook refreshes the graph; some MCP sessions watch a different active project,
 so always inspect freshness rather than assuming auto-watch is enabled.

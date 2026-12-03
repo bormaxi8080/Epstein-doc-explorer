@@ -6,6 +6,7 @@ Changes to this fork are recorded here; upstream history remains in Git.
 
 ### Fixed
 
+- Correct the local Explorer checkout directory name in the workspace and agent instructions.
 - Update local Explorer, Paperclip, and corpus paths for the OSINT workspace relocation.
 - Update local data paths to the operator-confirmed
   `/Volumes/Transcend/workspace/data/` after the external directory move.
