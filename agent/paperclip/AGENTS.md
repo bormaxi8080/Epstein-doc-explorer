@@ -11,7 +11,7 @@ this checkout. If stale, call `index_repository` for the exact checkout before
 using it. Refresh it after your source changes and commits, then check coverage;
 the Git hook alone refreshes only the operator's default graph.
 
-The current external data parent is `/Volumes/Transcend/workspace/data/`.
+The current external data parent is `/Volumes/Transcend/workspace/projects/osint/epstein-data/`.
 Read `docs/local-integrations.md` for current paths and integration evidence.
 Never treat a historical report as current download, analysis or review proof.
 Original inventories, frozen selections, original payloads and published bundles

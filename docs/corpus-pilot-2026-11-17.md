@@ -75,15 +75,15 @@ separate gates. Audio/video/Office support remains as described in the
 
 | Artifact | Path |
 | --- | --- |
-| Latest private bundle | `/Volumes/Transcend/workspace/data/EA-explorer/releases/pilot-250-private-20261117-analysis-complete/` |
+| Latest private bundle | `/Volumes/Transcend/workspace/projects/osint/epstein-data/EA-explorer/releases/pilot-250-private-20261117-analysis-complete/` |
 | Compatible SQLite | `document_analysis.db` in that bundle (369,377,280 bytes) |
 | Canonical TXT | `data/ocr/<prefix>/<doc_id>.txt` in that bundle |
-| Corpus and retained responses | `/Volumes/Transcend/workspace/data/EA-ocr/pilot-250/` |
-| Latest coverage/hash verification | `/Volumes/Transcend/workspace/data/EA-ocr/pilot-250/verification.json` |
-| Dated verification | `/Volumes/Transcend/workspace/data/EA-ocr/pilot-250/verification-20261117-analysis-complete.json` |
-| Latest local API proof | `/Volumes/Transcend/workspace/data/EA-ocr/pilot-250/api-verification.json` |
-| Targeted upgrade proof | `/Volumes/Transcend/workspace/data/EA-ocr/pilot-250/prompt-upgrade-verification-20261117.json` |
-| Prior OCR-complete verification | `/Volumes/Transcend/workspace/data/EA-ocr/pilot-250/verification-20261116-ocr-complete.json` |
+| Corpus and retained responses | `/Volumes/Transcend/workspace/projects/osint/epstein-data/EA-ocr/pilot-250/` |
+| Latest coverage/hash verification | `/Volumes/Transcend/workspace/projects/osint/epstein-data/EA-ocr/pilot-250/verification.json` |
+| Dated verification | `/Volumes/Transcend/workspace/projects/osint/epstein-data/EA-ocr/pilot-250/verification-20261117-analysis-complete.json` |
+| Latest local API proof | `/Volumes/Transcend/workspace/projects/osint/epstein-data/EA-ocr/pilot-250/api-verification.json` |
+| Targeted upgrade proof | `/Volumes/Transcend/workspace/projects/osint/epstein-data/EA-ocr/pilot-250/prompt-upgrade-verification-20261117.json` |
+| Prior OCR-complete verification | `/Volumes/Transcend/workspace/projects/osint/epstein-data/EA-ocr/pilot-250/verification-20261116-ocr-complete.json` |
 
 Published bundle directories are immutable. The previous November 16 bundles,
 original PDF paths, downloader ledger, inventory parts and upstream database
@@ -121,9 +121,9 @@ From the Explorer checkout, inspect status or start the private local API:
 
 ```bash
 .venv/bin/python scripts/process_corpus.py --config examples/corpus-pilot.json status
-HOST=127.0.0.1 SQLITE_TMPDIR=/Volumes/Transcend/workspace/data/EA-explorer/api-tmp \
-DB_PATH=/Volumes/Transcend/workspace/data/EA-explorer/releases/pilot-250-private-20261117-analysis-complete/document_analysis.db \
-TAG_CLUSTERS_PATH=/Volumes/Transcend/workspace/data/EA-explorer/releases/pilot-250-private-20261117-analysis-complete/tag_clusters.json npm run api
+HOST=127.0.0.1 SQLITE_TMPDIR=/Volumes/Transcend/workspace/projects/osint/epstein-data/EA-explorer/api-tmp \
+DB_PATH=/Volumes/Transcend/workspace/projects/osint/epstein-data/EA-explorer/releases/pilot-250-private-20261117-analysis-complete/document_analysis.db \
+TAG_CLUSTERS_PATH=/Volumes/Transcend/workspace/projects/osint/epstein-data/EA-explorer/releases/pilot-250-private-20261117-analysis-complete/tag_clusters.json npm run api
 ```
 
 No additional inference is needed to complete the automated pilot. Review or

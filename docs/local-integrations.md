@@ -1,8 +1,7 @@
 # Local integrations
 
-The operator-confirmed data parent after the 2026-11-29 move is
-`/Volumes/Transcend/workspace/data/`. `/Volumes/Transcend/projects/data/` does
-not exist on this machine. Use the following paths together:
+The checkout is `/Volumes/Transcend/workspace/projects/osint/epstein-archive/Epsteain-doc-explorer`.
+The external data parent is `/Volumes/Transcend/workspace/projects/osint/epstein-data/`. Use the following paths together:
 
 | Role | Path below the data parent |
 | --- | --- |
@@ -45,7 +44,7 @@ repaired locally; no packages were downloaded.
 ## Codebase Memory MCP
 
 The graph name is `Epstein-doc-explorer`, rooted at this checkout:
-`/Volumes/Transcend/workspace/projects/Epstein-doc-explorer`.
+`/Volumes/Transcend/workspace/projects/osint/epstein-archive/Epsteain-doc-explorer`.
 See [setup and refresh commands](codebase-memory-mcp.md). The local post-commit
 hook refreshes the graph; some MCP sessions watch a different active project,
 so always inspect freshness rather than assuming auto-watch is enabled.
@@ -106,3 +105,15 @@ live rules, verified its company/project and paths, called `list_projects`,
 `index_status`, `search_graph`, `get_code_snippet` and `check_index_coverage`,
 saved its evidence comment, and marked the issue done. The checkout was
 preserved. EPS-1 records the initial setup failures and was superseded.
+
+## OSINT workspace relocation — 2026-12-04
+
+The checkout was renamed in place on the same volume with its Git metadata and
+local artifacts. The external data directories use the common parent above.
+Oriol v1 PW-010 1.0.43 points its working inventory and checkpoint to `EA/`
+under that parent. Current checkpoint and recovery pointers resolve there.
+
+The local Compose configuration uses the existing loopback Viewer activation at
+`EA-distribution/work/relocated-workspace-20261117/releases/current` and the
+relocated checkout for processor commands. The Viewer opens the installed
+database read-only.

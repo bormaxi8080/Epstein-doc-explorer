@@ -17,8 +17,8 @@ Private descriptor SHA-256: `ec662a33bf4c22885eb8fa5b911274350b5c50b776c655413bb
 
 Prepared upload folders:
 
-- `/Volumes/Transcend/workspace/data/EA-distribution/public/`
-- `/Volumes/Transcend/workspace/data/EA-distribution/private-review/` (separate, unapproved)
+- `/Volumes/Transcend/workspace/projects/osint/epstein-data/EA-distribution/public/`
+- `/Volumes/Transcend/workspace/projects/osint/epstein-data/EA-distribution/private-review/` (separate, unapproved)
 
 Public contents include the exact full inventory, 24 independently compressed
 parts plus their original manifest, the paired frozen complete producer SQLite,
@@ -60,7 +60,7 @@ or raw HTTP envelopes are distributed. Source maps are separate from payloads.
 - No additional DOJ downloads, FCC/model calls, publication, Google upload, Git push
   or tag creation occurred during packaging.
 
-Detailed local proofs: `/Volumes/Transcend/workspace/data/EA-distribution/work/real-distribution-verification.json`,
+Detailed local proofs: `/Volumes/Transcend/workspace/projects/osint/epstein-data/EA-distribution/work/real-distribution-verification.json`,
 `containers-a9e4f6f0a1c2/verification.json`, `browser-iXnbWj/verification.json`,
 release verification.json files and catalogue build log under the same work root.
 
